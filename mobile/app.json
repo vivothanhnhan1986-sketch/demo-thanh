@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Goi Tho",
+    "slug": "goi-tho",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "splash": {
+      "backgroundColor": "#0D3B66"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.goitho.app"
+    },
+    "android": {
+      "package": "com.goitho.app"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
