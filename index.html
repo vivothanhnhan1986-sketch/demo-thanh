@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gọi Thợ - Kết nối thợ chuyên nghiệp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <div class="logo">
+        <span class="logo__icon">🔧</span>
+        <div>
+          <p class="logo__title">Gọi Thợ</p>
+          <p class="logo__subtitle">Kết nối nhanh - Uy tín hàng đầu</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#services">Dịch vụ</a>
+        <a href="#featured">Thợ nổi bật</a>
+        <a href="#steps">Quy trình</a>
+        <a href="#feedback">Đánh giá</a>
+        <a href="#booking">Đặt lịch</a>
+      </nav>
+      <a class="btn btn--primary" href="#booking">Đặt thợ ngay</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="badge">#1 Ứng dụng đặt thợ tại Việt Nam</span>
+          <h1>Gọi thợ trong <span class="text-gradient">30 phút</span> với ứng dụng Gọi Thợ</h1>
+          <p>
+            Đặt lịch sửa chữa điện, nước, điều hòa, vệ sinh nhà cửa... chỉ với vài thao tác đơn giản.
+            Hơn 5.000 thợ lành nghề được kiểm định kỹ năng và lý lịch, đảm bảo an tâm tuyệt đối.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#booking">Đặt lịch ngay</a>
+            <a class="btn btn--ghost" href="#steps">Tìm hiểu quy trình</a>
+          </div>
+          <ul class="hero__stats">
+            <li>
+              <strong>120.000+</strong>
+              <span>Khách hàng hài lòng</span>
+            </li>
+            <li>
+              <strong>4.9/5</strong>
+              <span>Xếp hạng trung bình</span>
+            </li>
+            <li>
+              <strong>63 tỉnh</strong>
+              <span>Phủ sóng toàn quốc</span>
+            </li>
+          </ul>
+        </div>
+        <div class="hero__visual">
+          <div class="card card--primary">
+            <p class="card__title">Thợ sẵn sàng</p>
+            <ul class="card__list" id="availableWorkers">
+              <!-- Rendered by JavaScript -->
+            </ul>
+          </div>
+          <div class="card card--secondary">
+            <p class="card__title">Ưu đãi trong tháng</p>
+            <ul class="card__list">
+              <li>Giảm 30% phí vệ sinh máy lạnh</li>
+              <li>Miễn phí khảo sát điện nước</li>
+              <li>Bảo hành 60 ngày cho mọi dịch vụ</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__header">
+          <h2>Dịch vụ phổ biến</h2>
+          <p>Chọn danh mục phù hợp để xem thợ đang sẵn sàng phục vụ bạn.</p>
+        </div>
+        <div class="categories" id="categories">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light" id="featured">
+      <div class="container">
+        <div class="section__header">
+          <h2>Thợ nổi bật trong tuần</h2>
+          <p>Được lựa chọn dựa trên đánh giá 5 sao và số lượt hoàn thành đơn.</p>
+        </div>
+        <div class="grid" id="workerGrid">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="steps">
+      <div class="container">
+        <div class="section__header">
+          <h2>Quy trình đặt thợ chỉ 4 bước</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="steps__number">1</span>
+            <h3>Chọn dịch vụ</h3>
+            <p>Lựa chọn danh mục sửa chữa phù hợp nhu cầu của bạn.</p>
+          </li>
+          <li>
+            <span class="steps__number">2</span>
+            <h3>Đặt lịch & mô tả vấn đề</h3>
+            <p>Điền đầy đủ thông tin thời gian, địa chỉ và mô tả chi tiết.</p>
+          </li>
+          <li>
+            <span class="steps__number">3</span>
+            <h3>Xác nhận thợ</h3>
+            <p>Ứng dụng gợi ý thợ phù hợp để bạn duyệt và xác nhận.</p>
+          </li>
+          <li>
+            <span class="steps__number">4</span>
+            <h3>Theo dõi & đánh giá</h3>
+            <p>Thợ hoàn thành công việc, bạn đánh giá và lưu lịch sử cho lần sau.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--light" id="feedback">
+      <div class="container">
+        <div class="section__header">
+          <h2>Khách hàng nói gì về Gọi Thợ</h2>
+        </div>
+        <div class="testimonials">
+          <article class="testimonial">
+            <p>"Thợ điện đến trong 20 phút, xử lý gọn gàng và hướng dẫn phòng tránh sự cố rất kỹ."</p>
+            <span>- Chị Mai, Quận 3</span>
+          </article>
+          <article class="testimonial">
+            <p>"App dễ dùng, nhân viên CSKH theo sát quá trình, rất yên tâm."</p>
+            <span>- Anh Tuấn, Long Biên</span>
+          </article>
+          <article class="testimonial">
+            <p>"Bảo hành dài, giá rõ ràng. Tôi đã giới thiệu cho cả gia đình sử dụng."</p>
+            <span>- Cô Lan, Đà Nẵng</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="booking">
+      <div class="container">
+        <div class="section__header">
+          <h2>Đặt lịch thợ</h2>
+          <p>Nhập thông tin dưới đây và Gọi Thợ sẽ kết nối chuyên gia phù hợp nhất cho bạn.</p>
+        </div>
+        <div class="booking">
+          <form class="booking__form" id="bookingForm">
+            <label for="customerName">Họ và tên</label>
+            <input id="customerName" name="customerName" type="text" placeholder="Nguyễn Văn A" required>
+
+            <label for="phone">Số điện thoại</label>
+            <input id="phone" name="phone" type="tel" placeholder="09xx xxx xxx" pattern="[0-9]{9,11}" required>
+
+            <label for="serviceSelect">Dịch vụ</label>
+            <select id="serviceSelect" name="service" required>
+              <!-- Rendered by JavaScript -->
+            </select>
+
+            <label for="schedule">Thời gian mong muốn</label>
+            <input id="schedule" name="schedule" type="datetime-local" required>
+
+            <label for="address">Địa chỉ</label>
+            <textarea id="address" name="address" rows="3" placeholder="Số nhà, đường, phường/xã, quận/huyện" required></textarea>
+
+            <label for="description">Mô tả vấn đề</label>
+            <textarea id="description" name="description" rows="4" placeholder="Ví dụ: Máy lạnh không lạnh, đã vệ sinh 2 tháng trước..." required></textarea>
+
+            <button class="btn btn--primary" type="submit">Xác nhận đặt thợ</button>
+          </form>
+          <aside class="booking__summary" id="bookingSummary" tabindex="-1">
+            <h3>Thông tin đặt lịch</h3>
+            <p>Chưa có dữ liệu. Hãy điền form để xem tóm tắt đơn đặt.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <p class="footer__title">Gọi Thợ - Thuê thợ dễ dàng</p>
+        <p>Hotline 24/7: 1900 6789</p>
+        <p>Email: hotro@goitho.vn</p>
+      </div>
+      <div>
+        <p class="footer__title">Tải ứng dụng</p>
+        <div class="app-links">
+          <a class="app-links__item" href="#">App Store</a>
+          <a class="app-links__item" href="#">Google Play</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer__title">Theo dõi chúng tôi</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="YouTube">YouTube</a>
+          <a href="#" aria-label="Zalo">Zalo</a>
+        </div>
+      </div>
+    </div>
+    <p class="footer__bottom">© 2024 Gọi Thợ. Bảo lưu mọi quyền.</p>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
